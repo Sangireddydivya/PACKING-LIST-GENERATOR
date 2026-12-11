@@ -1,0 +1,56 @@
+{
+   "trip_types": {
+     "hostel": {
+    "description": "Returning to / staying in a hostel",
+    "items": {
+      "Documents": ["ID card", "Hostel fee receipt", "Admission papers copy"],
+      "Electronics": ["Phone", "Phone charger", "Laptop", "Laptop charger", "Power bank", "Extension board", "Earphones"],
+      "Toiletries": ["Toothbrush", "Toothpaste", "Soap", "Shampoo", "Towel", "Comb", "Deodorant"],
+      "Study": ["Notebooks", "Pens", "ID lanyard"],
+      "Daily Life": ["Water bottle", "Bedsheet", "Pillow cover", "Lock and keys", "Slippers", "Bucket and mug", "Detergent", "Hangers"],
+      "Health": ["Regular medicines", "Basic first-aid kit"]
+    },
+    "clothes_per_day": [
+      {"item": "T-shirts", "per_day": 1, "cap": 7},
+      {"item": "Lowers / jeans", "per_day": 0.5, "cap": 4},
+      {"item": "Underwear", "per_day": 1, "cap": 8},
+      {"item": "Socks (pairs)", "per_day": 1, "cap": 7}
+    ]
+  },
+  "weekend trip": {
+    "description": "Short 2-4 day trip",
+    "items": {
+      "Documents": ["ID card", "Tickets / bookings", "Some cash"],
+      "Electronics": ["Phone", "Phone charger", "Power bank", "Earphones", "Camera"],
+      "Toiletries": ["Toothbrush", "Toothpaste", "Face wash", "Deodorant", "Sunscreen"],
+      "Essentials": ["Backpack", "Water bottle", "Sunglasses", "Sunscreen", "Snacks"],
+      "Health": ["Regular medicines", "Pain relief tablets", "Band-aids"]
+    },
+    "clothes_per_day": [
+      {"item": "T-shirts", "per_day": 1, "cap": 6},
+      {"item": "Shorts / pants", "per_day": 0.5, "cap": 3},
+      {"item": "Underwear", "per_day": 1, "cap": 6},
+      {"item": "Socks (pairs)", "per_day": 1, "cap": 6}
+    ]
+  },
+  "trek": {
+    "description": "Hiking / trekking trip",
+    "items": {
+      "Documents": ["ID card", "Trek permit", "Emergency contact list", "Some cash"],
+      "Gear": ["Trekking backpack", "Rain cover for bag", "Trekking shoes", "Trekking pole", "Headlamp / torch", "Extra batteries", "Sleeping bag", "Whistle"],
+      "Electronics": ["Phone", "Power bank", "Offline maps downloaded"],
+      "Clothing Extras": ["Rain jacket / poncho", "Warm jacket", "Cap / hat", "Gloves", "Sunglasses"],
+      "Food and Water": ["Water bottles (2L+)", "Energy bars", "Dry fruits", "Glucose / ORS"],
+      "Toiletries": ["Toothbrush", "Toothpaste", "Sunscreen", "Quick-dry towel", "Toilet paper"],
+      "Health": ["Regular medicines", "First-aid kit", "Pain relief spray", "Insect repellent", "Blister plasters"]
+    },
+    "clothes_per_day": [
+      {"item": "Quick-dry T-shirts", "per_day": 1, "cap": 4},
+      {"item": "Trek pants", "per_day": 0.5, "cap": 3},
+      {"item": "Underwear", "per_day": 1, "cap": 5},
+      {"item": "Trekking socks (pairs)", "per_day": 1, "cap": 5},
+      {"item": "Thermal inner", "per_day": 0.5, "cap": 2}
+    ]
+  }
+  }
+}
